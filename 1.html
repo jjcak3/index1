@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>甲醛甲醇生产厂家 - 镇江市名达化工有限公司</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Microsoft YaHei", sans-serif;
+}
+
+/* 置顶条幅：精准调整LOGO和电话区位置（保留之前的像素调整） */
+.top-header {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+background: #fff;
+border-bottom: 1px solid #e6e6e6;
+padding: 10px 50px;
+height: 60px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+z-index: 9999;
+}
+/* 左侧LOGO+公司信息区：向右挪动100px + 匹配参考样式 */
+.logo-area {
+display: flex;
+align-items: center;
+gap: 15px;
+flex-shrink: 0;
+margin-left: 100px; /* 保留：LOGO右挪100px */
+}
+.logo {
+width: 40px;
+height: 40px;
+background: linear-gradient(135deg, #1890ff, #0066cc);
+color: #fff;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 4px;
+font-weight: bold;
+font-size: 16px;
+}
+.company-info {
+line-height: 1.2;
+}
+.company-name {
+font-size: 18px;
+font-weight: bold;
+color: #333;
+letter-spacing: 0;
+}
+/* 中间标语区 */
+.slogan-area {
+position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%, -50%);
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 2px;
+}
+.slogan-text {
+font-size: 12px;
+color: #999;
+}
+/* 右侧电话区：整体左挪100px + 销售热线单独左挪20px */
+.contact-tel {
+display: flex;
+align-items: center;
+gap: 8px;
+flex-shrink: 0;
+margin-left: auto;
+margin-right: 150px; /* 保留：电话区左挪100px */
+}
+.tel-content {
+text-align: right;
+display: flex;
+align-items: center;
+gap: 5px;
+}
+.tel-content .label {
+font-size: 12px;
+color: #ccc;
+margin-bottom: 0;
+margin-right: 20px; /* 保留：销售热线单独左挪20px */
+}
+/* 核心：电话号码跳动/闪烁特效（取消滚动） */
+.tel-content .tel {
+font-size: 18px;
+font-weight: bold;
+color: #1890ff;
+letter-spacing: 0;
+overflow: visible;
+height: auto;
+line-height: 1;
+/* 跳动动画 */
+animation: telBounce 1s infinite alternate;
+}
+/* 跳动动画关键帧 */
+@keyframes telBounce {
+0% { transform: scale(1); opacity: 1; }
+50% { transform: scale(1.1); opacity: 0.8; }
+100% { transform: scale(1); opacity: 1; }
+}
+/* 二维码占位 */
+.qrcode-icon {
+width: 40px;
+height: 40px;
+border: 1px solid #e6e6e6;
+margin-left: 15px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: #ccc;
+font-size: 20px;
+}
+
+/* 导航栏：左挪100px（保留） */
+.nav-bar {
+position: fixed;
+top: 60px;
+left: 0;
+width: 100%;
+background: #0066cc;
+padding: 0 180px; /* 保留：左挪100px */
+height: 55px;
+display: flex;
+align-items: center;
+justify-content: flex-end;
+z-index: 9998;
+}
+.nav-menu {
+display: flex;
+gap: 0;
+list-style: none;
+flex-wrap: wrap;
+}
+.nav-menu a {
+display: block;
+padding: 0 28px;
+height: 55px;
+line-height: 55px;
+color: #fff;
+text-decoration: none;
+font-size: 16px;
+transition: all 0.3s;
+white-space: nowrap;
+border-right: 1px solid #0052a3;
+}
+.nav-menu a:first-child {
+border-left: 1px solid #0052a3;
+}
+.nav-menu a:hover, .nav-menu a.active {
+background: #0052a3;
+color: #fff;
+}
+
+/* 主内容区 */
+.main-content {
+margin-top: 115px;
+width: 100%;
+}
+
+/* 主页大图横幅：替换为高清化工生产车间实景图（通用化工场景） */
+.banner {
+width: 100%;
+height: 450px;
+/* 高清化工生产车间实景图 - 适配网页显示 */
+background: url(https://picsum.photos/id/180/1920/450) center center no-repeat; 
+background-size: cover;
+position: relative;
+}
+.banner::after {
+content: "";
+position: absolute;
+top: 0; left: 0; right: 0; bottom: 0;
+background: rgba(0,0,0,0.3);
+}
+.banner-text {
+position: absolute;
+z-index: 1;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+color: #fff;
+text-align: center;
+width: 90%;
+}
+.banner-text h1 {
+font-size: 36px;
+margin-bottom: 15px;
+text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+.banner-text p {
+font-size: 18px;
+text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* 公司简介 */
+.content {
+width: 95%;
+max-width: 1200px;
+margin: 50px auto;
+padding: 0 20px;
+text-align: center;
+}
+.content h2 {
+font-size: 28px;
+color: #333;
+margin-bottom: 20px;
+position: relative;
+padding-bottom: 10px;
+}
+.content h2::after {
+content: "";
+position: absolute;
+bottom: 0;
+left: 50%;
+transform: translateX(-50%);
+width: 80px;
+height: 3px;
+background: #0066cc;
+}
+.content p {
+font-size: 16px;
+line-height: 1.8;
+color: #666;
+text-align: justify;
+max-width: 900px;
+margin: 0 auto;
+}
+
+/* 主营产品展示区 */
+.product {
+width: 100%;
+background: #f8f9fa;
+padding: 60px 20px;
+margin: 30px 0;
+}
+.product h2 {
+font-size: 28px;
+color: #333;
+text-align: center;
+margin-bottom: 40px;
+position: relative;
+padding-bottom: 10px;
+}
+.product h2::after {
+content: "";
+position: absolute;
+bottom: 0;
+left: 50%;
+transform: translateX(-50%);
+width: 80px;
+height: 3px;
+background: #0066cc;
+}
+.product-box {
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+max-width: 1200px;
+margin: 0 auto;
+}
+.item {
+width: 350px;
+background: #fff;
+padding: 30px 20px;
+border-radius: 8px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+border-top: 4px solid #0066cc;
+transition: transform 0.3s;
+}
+.item:hover {
+transform: translateY(-8px);
+}
+.item h3 {
+font-size: 20px;
+color: #0066cc;
+margin-bottom: 15px;
+text-align: center;
+}
+.item p {
+font-size: 15px;
+line-height: 1.7;
+color: #666;
+text-align: justify;
+}
+
+/* 底部版权栏 */
+.footer {
+background: #0066cc;
+color: #fff;
+text-align: center;
+padding: 30px 0;
+font-size: 14px;
+line-height: 1.8;
+}
+
+/* 通用弹窗样式 */
+.modal-mask {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.5);
+display: none;
+justify-content: center;
+align-items: center;
+z-index: 9997;
+}
+.modal-box {
+width: 90%;
+max-width: 650px;
+background: #fff;
+border-radius: 8px;
+overflow: hidden;
+box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+max-height: 85vh;
+display: flex;
+flex-direction: column;
+}
+.modal-header {
+background: #0066cc;
+color: #fff;
+padding: 18px 25px;
+font-size: 18px;
+font-weight: bold;
+}
+.modal-body {
+padding: 30px 25px;
+font-size: 15px;
+line-height: 1.8;
+color: #333;
+overflow-y: auto;
+text-align: justify;
+}
+.modal-body strong {
+color: #0066cc;
+font-size: 16px;
+font-weight: bold;
+}
+.modal-footer {
+padding: 0 25px 20px;
+text-align: right;
+border-top: 1px solid #e6eef8;
+}
+.modal-close {
+background: #0066cc;
+color: #fff;
+border: none;
+padding: 8px 22px;
+border-radius: 4px;
+cursor: pointer;
+font-size: 14px;
+transition: background 0.3s;
+}
+.modal-close:hover {
+background: #0052a3;
+}
+
+/* 手机端适配 */
+@media (max-width: 768px) {
+.top-header {
+height: auto;
+padding: 10px 15px;
+flex-direction: column;
+justify-content: center;
+gap: 10px;
+position: relative;
+}
+.logo-area {
+margin-left: 0; /* 移动端取消LOGO右挪 */
+width: 100%;
+justify-content: center;
+}
+.slogan-area {
+position: static;
+transform: none;
+margin: 10px 0;
+}
+.contact-tel {
+margin: 0 auto;
+width: 100%;
+justify-content: center;
+}
+.tel-content .label {
+margin-right: 0; /* 移动端取消销售热线左挪 */
+}
+.qrcode-icon {
+display: none; /* 移动端隐藏二维码 */
+}
+.tel-content .tel {
+font-size: 18px;
+animation: telBounce 1s infinite alternate; /* 移动端保留跳动 */
+}
+.company-name {
+font-size: 20px;
+}
+.nav-bar {
+top: auto;
+position: relative;
+height: auto;
+padding: 10px 15px;
+justify-content: center;
+}
+.nav-menu a {
+height: 45px;
+line-height: 45px;
+padding: 0 15px;
+font-size: 14px;
+border-right: 1px solid #0052a3;
+}
+.main-content {
+margin-top: 0;
+}
+.banner {
+height: 300px;
+}
+.banner-text h1 {
+font-size: 24px;
+}
+.banner-text p {
+font-size: 16px;
+}
+.content h2, .product h2 {
+font-size: 24px;
+}
+.item {
+width: 100%;
+max-width: 350px;
+padding: 20px 15px;
+}
+.modal-box {
+max-width: 95%;
+max-height: 80vh;
+}
+.modal-body {
+padding: 20px 15px;
+font-size: 14px;
+}
+}
+</style>
+</head>
+
+<body>
+<!-- 置顶条幅 -->
+<div class="top-header">
+    <div class="logo-area">
+        <div class="logo">名达</div>
+        <div class="company-info">
+            <div class="company-name">镇江市名达化工有限公司</div>
+        </div>
+    </div>
+    <div class="slogan-area">
+        <div class="slogan-text">质量为先、价格保证</div>
+        <div class="slogan-text">客户至上、合作共赢</div>
+    </div>
+    <div class="contact-tel">
+        <div class="tel-content">
+            <div class="label">全国24小时服务热线</div>
+            <!-- 取消滚动，仅显示固定电话+跳动特效 -->
+            <div class="tel">182-4886-5850</div>
+        </div>
+        <div class="qrcode-icon">📱</div>
+    </div>
+</div>
+
+<!-- 导航栏 -->
+<div class="nav-bar">
+    <ul class="nav-menu">
+        <li><a href="#" class="active" onclick="closeAllModal()">首页</a></li>
+        <li><a onclick="openModal('aboutModal')">关于我们</a></li>
+        <li><a onclick="openModal('productModal')">产品中心</a></li>
+        <li><a onclick="openModal('contactModal')">联系我们</a></li>
+    </ul>
+</div>
+
+<!-- 主内容区 -->
+<div class="main-content">
+    <div class="banner">
+        <div class="banner-text">
+            <h1>专业甲醛甲醇生产厂家 - 镇江市名达化工</h1>
+            <p>绿色生产 · 高端品质 · 全链服务 · 全国配送</p>
+        </div>
+    </div>
+
+    <div class="content">
+        <h2>公司简介</h2>
+        <p>
+镇江市名达化工有限公司是一家集生产、仓储、销售于一体的专业化化工企业，深耕甲醛甲醇行业多年，以"品质为先、绿色高效"为核心发展理念，打造现代化生产基地与全流程标准化生产体系。主营工业级甲醛、高纯度甲醇，产品纯度高、稳定性强，全面符合国家GB标准，广泛应用于化工合成、新能源、医药电子、木材加工、纺织印染等千行百业，是200余家工业企业的长期信赖合作伙伴。
+        </p>
+    </div>
+
+    <div class="product">
+        <h2>主营产品</h2>
+        <div class="product-box">
+            <div class="item">
+                <h3>工业级甲醛</h3>
+                <p>可定制37%-55%不同浓度，采用尾气循环工艺+低转化无醇工艺生产，甲醇消耗低、产品纯度高。每批产品经气相色谱、水分滴定严格检测，附带MSDS、质检报告等全套合规文件，符合国家GB标准，适用于木材加工、化工合成、纺织印染、塑料制造、医药生产、防腐杀菌等领域。</p>
+            </div>
+            <div class="item">
+                <h3>高纯度甲醇</h3>
+                <p>纯度稳定达98%以上，含BV-Ⅲ级、MOS级高端款，采用国际主流一氧化碳加压催化加氢法+低压合成工艺，能耗更低、杂质残留更少。经多级精馏、化学净化及超净过滤全流程处理，适用于化工合成、新能源清洁燃料/制氢、医药消毒剂/萃取、精密电子、农业加工等场景，满足高端行业需求。</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>镇江市名达化工有限公司 版权所有 © 2026</p>
+        <p>主营：甲醛甲醇生产、定制、批发供应 | 工业级甲醛 | 高纯度甲醇 | 全国配送</p>
+        <p>销售热线：182-4886-5850 | 公司地址：江苏省镇江市化工园区</p>
+    </div>
+</div>
+
+<!-- 关于我们弹窗 -->
+<div class="modal-mask" id="aboutModal">
+    <div class="modal-box">
+        <div class="modal-header">关于我们</div>
+        <div class="modal-body">
+在煤化工产业链中，甲醛与甲醇作为核心基础化工原料，被誉为“化工产业的基石”，广泛渗透于化工合成、新能源、医药电子、木材加工、纺织印染等千行百业，其产品品质与供应稳定性，直接决定下游企业的生产效率、成本控制与产品竞争力。镇江市名达化工作为专业甲醛甲醇生产厂家，深耕行业多年，以绿色生产、高端品质、全链服务，成为众多企业信赖的长期合作伙伴，用匠心工艺赋能产业高质量发展。<br><br>
+<strong>深耕化工领域，筑牢生产实力根基</strong>——作为实力雄厚的甲醛甲醇生产厂家，我们始终将“品质为先、绿色高效”作为核心发展理念，投入重金打造现代化生产基地，配备全套先进生产设备与精密检测仪器，构建从原料采购到成品出厂的全流程标准化生产体系。厂区选址符合化工产业园区规划，交通便捷，可高效衔接原料运输与成品配送，从源头保障供货效率，彻底解决下游企业“货源不稳、供货滞后”的痛点。<br><br>
+在生产工艺上，我们紧跟行业技术升级趋势，优化甲醇生产工艺，采用国际主流的一氧化碳加压催化加氢法，搭配低压合成工艺替代传统高压技术，能耗更低、杂质残留更少，从源头规避副产物对产品品质的影响；甲醛生产则融合尾气循环工艺与低转化无醇工艺，可根据下游需求生产37%-55%不同浓度产品，同时大幅降低甲醇消耗，提升产品纯度与稳定性。通过多级精馏、化学净化及超净过滤全流程处理，我们的甲醇纯度稳定达到98%以上，高端BV-Ⅲ级、MOS级产品可满足精密电子、医药制剂等高端场景需求，甲醛产品则全面符合GB标准，每一批产品均经过气相色谱、水分滴定等严格检测，附带MSDS、质检报告等全套合规文件，助力下游企业安心生产、合规运营。<br><br>
+<strong>全场景产品覆盖，适配千行百业需求</strong>——作为专业甲醛甲醇生产厂家，我们立足市场需求，打造多元化产品矩阵，可精准匹配不同行业的个性化需求，实现“一站式供应、定制化服务”。甲醇作为“万能化工原料”，是连接能源与化工领域的核心纽带，我们的甲醇产品广泛应用于化工合成（生产甲醛、醋酸、甲酸甲酯等）、新能源（清洁燃料添加剂、制氢原料）、医药（消毒剂调配、药品萃取）、农业（甲醇蛋白、种子消毒）等领域，凭借高纯度、高稳定性的优势，成为200余家工业企业的长期合作伙伴。<br><br>
+甲醛产品则依托优质甲醇原料，实现全产业链协同生产，单吨甲醛消耗甲醇量严格控制在行业合理范围，有效帮助下游企业控制生产成本。其应用场景涵盖木材加工（脲醛树脂、酚醛树脂生产）、纺织印染（面料固色助剂）、塑料制造（聚甲醛、氨基塑料）、医药生产（安乃近、氨基比林等药物合成）、防腐杀菌（福尔马林制备）等多个领域，无论是工业级甲醛的大规模供应，还是高纯甲醛的精准定制，我们都能高效响应，灵活调整产品浓度、包装规格，满足不同客户的生产需求。<br><br>
+<strong>绿色合规生产，践行企业社会责任</strong>——在化工生产领域，绿色环保与合规运营是企业的立身之本。作为负责任的甲醛甲醇生产厂家，我们严格遵循国家环保政策，投入先进的三废处理设备，优化生产工艺减少废气、废水、废渣排放，通过热量综合利用技术，提高能源利用率，推动循环经济发展，实现“生产高效、环保达标”的双重目标。同时，公司具备危险化学品经营许可证、GB/T 19001质量管理体系认证等齐全资质，生产流程全程符合行业规范，既保障生产安全，也为下游企业提供合规可靠的原料保障，助力全产业链绿色升级。<br><br>
+<strong>全链服务护航，实现互利共赢</strong>——我们深知，优质的产品离不开完善的服务。作为专业甲醛甲醇生产厂家，我们构建了“售前咨询、售中对接、售后保障”的全周期服务体系。专业技术团队全程跟进，为客户提供产品选型、工艺优化、安全操作等一对一咨询服务，帮助客户降低生产成本、提升生产效率；拥有2万平方米现代化仓储基地及大型储罐，年处理化工原料超万吨，可实现大批量、常态化供应；依托战略合作运输网络，实现省内24小时直达，全国主要城市72小时送达，高效响应客户生产时效需求。此外，我们针对批量采购客户推出阶梯优惠政策，支持长期合作协议签订，为下游企业稳定控本提供保障。<br><br>
+从原料筛选到成品出厂，从工艺优化到服务升级，我们始终以匠心打磨产品，以诚信服务客户，致力于成为国内领先的甲醛甲醇生产厂家。无论您是化工合成企业、新能源企业，还是木材加工、医药生产企业，只要有甲醛甲醇采购需求，我们都能为您提供高性价比、高稳定性的产品与省心高效的全链解决方案。携手镇江市名达化工，以优质化工原料为支撑，共促产业升级，实现互利共赢！<br><br>
+<strong>关键词</strong>：甲醛甲醇生产厂家、甲醛生产厂家、甲醇生产厂家、工业级甲醛供应、高纯度甲醇厂家、甲醛甲醇定制、化工原料供应商
+        </div>
+        <div class="modal-footer">
+            <button class="modal-close" onclick="closeModal('aboutModal')">关闭</button>
+        </div>
+    </div>
+</div>
+
+<!-- 产品中心弹窗 -->
+<div class="modal-mask" id="productModal">
+    <div class="modal-box">
+        <div class="modal-header">产品中心</div>
+        <div class="modal-body">
+            <strong>一、工业级甲醛</strong><br>
+            浓度规格：37%（常规款）、40%、45%、50%、55%（可定制）<br>
+            产品等级：工业级（符合国家GB/T 9009-2011标准）<br>
+            生产工艺：尾气循环工艺 + 低转化无醇合成工艺<br>
+            产品特点：甲醇消耗低、纯度高、稳定性强，无额外杂质残留<br>
+            检测标准：每批经气相色谱分析、水分滴定、酸度检测<br>
+            配套文件：MSDS化学品安全技术说明书、产品质检报告、合格证<br>
+            包装规格：200L塑料桶、1000L IBC吨桶、槽车散装（可定制）<br>
+            应用场景：木材加工（脲醛/酚醛树脂）、化工合成、纺织印染固色、塑料制造、医药合成、福尔马林制备、防腐杀菌等<br><br>
+
+            <strong>二、高纯度甲醇</strong><br>
+            纯度规格：98%（常规工业级）、99.5%、99.9%（精甲醇）、BV-Ⅲ级、MOS级（高端电子级）<br>
+            产品等级：工业级/精密电子级/医药级<br>
+            生产工艺：一氧化碳加压催化加氢法 + 低压合成工艺，多级精馏+化学净化+超净过滤<br>
+            产品特点：能耗低、杂质含量极低、水溶性好、化学稳定性强<br>
+            检测标准：气相色谱检测纯度、水分含量≤0.05%、酸度≤0.001%<br>
+            配套文件：MSDS化学品安全技术说明书、产品质检报告、资质证明<br>
+            包装规格：200L铁桶/塑料桶、1000L IBC吨桶、槽车散装（可定制）<br>
+            应用场景：化工合成（甲醛/醋酸/甲酸甲酯）、新能源（清洁燃料添加剂/制氢原料）、医药（消毒剂调配/药品萃取）、精密电子（清洗剂/溶剂）、农业（甲醇蛋白/种子消毒）等<br><br>
+
+            <strong>三、定制化服务与供应保障</strong><br>
+            1. 可根据客户需求调整产品浓度、包装规格，支持小批量定制与大批量稳定供应；<br>
+            2. 2万平方米现代化仓储基地，大型储罐储备，年处理能力超万吨，货源充足；<br>
+            3. 战略合作物流团队，危险品运输资质齐全，省内24小时直达，全国主要城市72小时送达；<br>
+            4. 批量采购享阶梯优惠政策，支持长期合作协议签订，免费提供技术咨询与使用指导；<br>
+            5. 所有产品均符合国家环保与安全标准，全程可追溯，保障下游企业合规生产。
+        </div>
+        <div class="modal-footer">
+            <button class="modal-close" onclick="closeModal('productModal')">关闭</button>
+        </div>
+    </div>
+</div>
+
+<!-- 联系我们弹窗 -->
+<div class="modal-mask" id="contactModal">
+    <div class="modal-box">
+        <div class="modal-header">联系我们</div>
+        <div class="modal-body">
+            <strong>核心联系方式</strong><br>
+            销售热线：182-4886-5850（24小时在线）<br>
+            业务微信：182-4886-5850（同手机号，可加好友洽谈）<br>
+            公司座机：0511-XXXXXXXX<br>
+            电子邮箱：mdhg@zjmdd化工.com<br><br>
+
+            <strong>公司地址</strong><br>
+            江苏省镇江市XX化工产业园区XX路XX号<br><br>
+
+            <strong>业务范围</strong><br>
+            甲醛甲醇生产、定制、批发供应；工业级甲醛供应；高纯度甲醇（含电子级/医药级）销售；化工原料技术咨询与配套服务<br><br>
+
+            <strong>合作须知</strong><br>
+            1. 支持上门考察、样品寄送（样品免费，运费自理）；<br>
+            2. 所有订单签订正式合同，支持对公转账，开具增值税专用发票；<br>
+            3. 危险品运输，全程物流跟踪，确保货物安全准时送达；<br>
+            4. 专业技术团队7*16小时在线，为客户解决产品选型、使用、储存等问题。
+        </div>
+        <div class="modal-footer">
+            <button class="modal-close" onclick="closeModal('contactModal')">关闭</button>
+        </div>
+    </div>
+</div>
+
+<!-- 核心交互脚本 -->
+<script>
+// 关闭所有弹窗的通用函数
+function closeAllModal() {
+    const allModals = document.querySelectorAll('.modal-mask');
+    allModals.forEach(modal => {
+        modal.style.display = 'none';
+    });
+}
+
+// 打开指定弹窗
+function openModal(modalId) {
+    closeAllModal();
+    document.getElementById(modalId).style.display = 'flex';
+}
+
+// 关闭指定弹窗
+function closeModal(modalId) {
+    document.getElementById(modalId).style.display = 'none';
+}
+
+// 点击遮罩层关闭对应弹窗
+const masks = document.querySelectorAll('.modal-mask');
+masks.forEach(mask => {
+    mask.addEventListener('click', function(e) {
+        if (e.target === this) {
+            this.style.display = 'none';
+        }
+    });
+});
+</script>
+</body>
+</html>
